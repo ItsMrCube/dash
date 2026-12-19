@@ -13,7 +13,7 @@
         "@types/bun": "1.4.5",
         "svelte": "5.61.0",
         "svelte-adapter-bun": "0.5.2",
-        "systeminformation": "5.33.34",
+        "systeminformation": "6.0.5",
         "tailwindcss": "4.3.5",
         "typescript": "5.9.3",
         "vite": "7.3.8",
@@ -297,7 +297,7 @@
 
     "svelte-adapter-bun": ["svelte-adapter-bun@0.5.2", "", { "dependencies": { "tiny-glob": "^0.2.9" } }, "sha512-xEtFgaal6UgrCwwkSIcapO9kopoFNUYCYqyKCikdqxX9bz2TDYnrWQZ7qBnkunMxi1HOIERUCvTcebYGiarZLA=="],
 
-    "systeminformation": ["systeminformation@5.33.34", "", { "os": "!aix", "bin": { "systeminformation": "lib/cli.js" } }, "sha512-BZiyKcaViToXdvv29HerUu0KMaT1oCv4Z4pX93W6ev3SRDvLEVYnVWVH7FIEb720lypG6fes7jElG1Wyfyk8QA=="],
+    "systeminformation": ["systeminformation@6.0.5", "", { "os": "!aix", "bin": { "systeminformation": "dist/cli.js" } }, "sha512-NiABUpUqyxW2gtuqSrG/JoceL+14JjETABVq5sgTmqrCgxYKTqCbUaRMy+uW5uaDekM/okXO+xS1REE2AodXgg=="],
 
     "tailwindcss": ["tailwindcss@4.3.5", "", {}, "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ=="],
 
