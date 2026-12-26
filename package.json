@@ -16,7 +16,7 @@
 		"@types/bun": "1.5.0",
 		"svelte": "5.63.0",
 		"svelte-adapter-bun": "0.5.2",
-		"systeminformation": "5.33.37",
+		"systeminformation": "6.4.1",
 		"tailwindcss": "4.3.5",
 		"typescript": "5.9.3",
 		"vite": "7.3.8"
