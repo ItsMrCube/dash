@@ -8,7 +8,7 @@
 		"preview": "bun -b run vite build && bun run vite preview"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@catppuccin/tailwindcss": "1.0.0",
 		"@sveltejs/kit": "2.70.3",
 		"@tailwindcss/forms": "0.5.11",
@@ -16,7 +16,7 @@
 		"@types/bun": "1.5.0",
 		"svelte": "5.63.0",
 		"svelte-adapter-bun": "0.5.2",
-		"systeminformation": "5.33.37",
+		"systeminformation": "5.33.41",
 		"tailwindcss": "4.3.5",
 		"typescript": "5.9.3",
 		"vite": "7.3.8"
